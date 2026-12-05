@@ -1,0 +1,12 @@
+intern>=1.4
+numpy
+scipy
+scikit-learn
+matplotlib
+joblib
+segmentation-models-pytorch   # only for --arch smp_unet (pretrained encoders)
+# torch: install the CUDA build FIRST, e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu132
+# (installing segmentation-models-pytorch afterwards can pull a CPU torch from PyPI;
+#  if torch.cuda.is_available() turns False, reinstall from the CUDA index with --no-deps)
+torch
